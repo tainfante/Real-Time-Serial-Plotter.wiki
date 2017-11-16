@@ -12,7 +12,7 @@ Koncepcja:
 * Każdy kontener z treścią posiadał będzie oddzielny plik .fxml oraz oddzielny kontroler .java.
 * Oprócz głównego wzorca projektowego MVC zostanie wykorzystany wzorzec Singleton, np. w klasie odpowiadającej za komunikację szeregową, gdzie na całą aplikację ma być tylko jedna instancja tej klasy. 
 * Dane do wykreślenia będą wysyłane w odpowiednich ramkach (pakietach) i tylko te ramki będą rysowane.
-* (opcjonalnie) Automatyczne rozpoznawanie liczby wykresów do wykreślenia.
+* Automatyczne rozpoznawanie liczby wykresów do wykreślenia.
 * (opcjonalnie) Możliwość wybrania formatu danych (np. ASCII lub integer).
 
 Harmonogram prac:
