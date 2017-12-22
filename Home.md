@@ -18,7 +18,7 @@ Koncepcja:
 
 
 Harmonogram prac:
-19.10 Plan projektu, założony projekt na github
-16.11 Komunikacja szeregowa, layout aplikacji
-30.11 Wyświetlanie danych na wykresie w czasie rzeczywistym
-14.01 Dopracowanie wizualne
+* 19.10 Plan projektu, założony projekt na github
+* 16.11 Komunikacja szeregowa, layout aplikacji
+* 30.11 Wyświetlanie danych na wykresie w czasie rzeczywistym
+* 14.01 Dopracowanie wizualne
