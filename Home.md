@@ -1,1 +1,24 @@
-Welcome to the Real-Time-Serial-Plotter wiki!
+### Welcome to the Real Time Serial Plotter wiki!
+
+Celem programu jest wizualizacja danych otrzymywanych z portu szeregowego w formie wykresów w czasie rzeczywistym.
+
+Skład zespołu:
+* Agata Dul - rysowanie wykresów, style css, layout
+* Arkadiusz Bochyński - komunikacja szeregowa, architektura programu
+
+Koncepcja:
+* Do odczytu danych z portu szeregowego posłuży napisana w Javie bilioteka PureJavaComm.
+* Do wykreślenia otrzymanych danych zostanie wykorzystane JavaFX Charts API.
+* Każdy kontener z treścią posiadał będzie oddzielny plik .fxml oraz oddzielny kontroler .java.
+* Oprócz głównego wzorca projektowego MVC zostanie wykorzystany wzorzec Singleton, np. w klasie odpowiadającej za komunikację szeregową, gdzie na całą aplikację ma być tylko jedna instancja tej klasy. 
+* Dane do wykreślenia będą wysyłane w odpowiednich ramkach (pakietach) i tylko te ramki będą rysowane.
+* Obliczana będzie suma kontrolna pakietu danych.
+* Automatyczne rozpoznawanie liczby wykresów do wykreślenia.
+* Możliwość wyeksportowania danych.
+
+
+Harmonogram prac:
+19.10 Plan projektu, założony projekt na github
+16.11 Komunikacja szeregowa, layout aplikacji
+30.11 Wyświetlanie danych na wykresie w czasie rzeczywistym
+14.01 Dopracowanie wizualne
