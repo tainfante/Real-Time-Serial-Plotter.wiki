@@ -11,7 +11,7 @@ Założenia:
 * Do wykreślenia otrzymanych danych zostanie wykorzystane JavaFX Charts API.
 * Do odbioru danych z portu szeregowego posłuży napisana w Javie biblioteka PureJavaCom
 * Każdy kontener z treścią posiadał będzie oddzielny plik .fxml oraz oddzielny kontroler .java.
-* Oprócz głównego wzorca projektowego MVC zostanie wykorzystany wzorzec Singleton, np. w klasie odpowiadającej za 
+* Oprócz głównego wzorca projektowego MVC zostanie wykorzystany wzorzec Singleton, np. w klasie odpowiadającej za
   komunikację szeregową, gdzie na całą aplikację ma być tylko jedna instancja tej klasy.
 * Dane do wykreślenia będą wysyłane w odpowiednich ramkach (pakietach) i tylko te ramki będą rysowane.
 * Automatyczne rozpoznawanie liczby wykresów do wykreślenia.
@@ -27,5 +27,4 @@ Harmonogram prac:
 * 14.01 Dopracowanie wizualne
 
 
-Raport:
-[Project Raport](C:\Users\Agata\Desktop\Agata\Elektronika\Semestr2\Semestr2\Zaawansowane programowanie w języku java\Sprawozdanie_ZPJJ_Dul_Bochynski.pdf "Sprawozdanie")
+[Raport](C:\Users\Agata\Desktop\Agata\Elektronika\Semestr2\Semestr2\Zaawansowane_programowanie_w_języku_java\Sprawozdanie_ZPJJ_Dul_Bochynski.pdf "Sprawozdanie")
