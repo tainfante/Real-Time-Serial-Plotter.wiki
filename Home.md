@@ -25,3 +25,7 @@ Harmonogram prac:
 * 16.11 Komunikacja szeregowa, layout aplikacji
 * 30.11 Wyświetlanie danych na wykresie w czasie rzeczywistym
 * 14.01 Dopracowanie wizualne
+
+
+Raport:
+[Project Raport](C:\Users\Agata\Desktop\Agata\Elektronika\Semestr2\Semestr2\Zaawansowane programowanie w języku java\Sprawozdanie_ZPJJ_Dul_Bochynski.pdf "Sprawozdanie")
