@@ -7,9 +7,9 @@ Skład zespołu:
 * Arkadiusz Bochyński - komunikacja szeregowa, architektura programu
 
 Założenia:
-*       Do odczytu danych z portu szeregowego posłuży napisana w Javie biblioteka 
-        PureJavaComm.
+
 * 	Do wykreślenia otrzymanych danych zostanie wykorzystane JavaFX Charts API.
+*       Do odczytu danych z portu szeregowego posłuży napisana w Javie biblioteka PureJavaComm
 * 	Każdy kontener z treścią posiadał będzie oddzielny plik .fxml oraz oddzielny kontroler .java.
 * 	Oprócz głównego wzorca projektowego MVC zostanie wykorzystany wzorzec Singleton, np. w klasie odpowiadającej za 
         komunikację szeregową, gdzie na całą aplikację ma być tylko jedna instancja tej klasy.
