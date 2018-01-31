@@ -6,15 +6,17 @@ Skład zespołu:
 * Agata Dul - rysowanie wykresów, style css, layout
 * Arkadiusz Bochyński - komunikacja szeregowa, architektura programu
 
-Koncepcja:
-* Do odczytu danych z portu szeregowego posłuży napisana w Javie bilioteka PureJavaComm.
-* Do wykreślenia otrzymanych danych zostanie wykorzystane JavaFX Charts API.
-* Każdy kontener z treścią posiadał będzie oddzielny plik .fxml oraz oddzielny kontroler .java.
-* Oprócz głównego wzorca projektowego MVC zostanie wykorzystany wzorzec Singleton, np. w klasie odpowiadającej za komunikację szeregową, gdzie na całą aplikację ma być tylko jedna instancja tej klasy. 
-* Dane do wykreślenia będą wysyłane w odpowiednich ramkach (pakietach) i tylko te ramki będą rysowane.
-* Obliczana będzie suma kontrolna pakietu danych.
-* Automatyczne rozpoznawanie liczby wykresów do wykreślenia.
-* Możliwość wyeksportowania danych.
+Założenia:
+*       Do odczytu danych z portu szeregowego posłuży napisana w Javie biblioteka PureJavaComm.
+* 	Do wykreślenia otrzymanych danych zostanie wykorzystane JavaFX Charts API.
+* 	Każdy kontener z treścią posiadał będzie oddzielny plik .fxml oraz oddzielny kontroler .java.
+* 	Oprócz głównego wzorca projektowego MVC zostanie wykorzystany wzorzec Singleton, np. w klasie odpowiadającej za 
+        komunikację szeregową, gdzie na całą aplikację ma być tylko jedna instancja tej klasy.
+* 	Dane do wykreślenia będą wysyłane w odpowiednich ramkach (pakietach) i tylko te ramki będą rysowane.
+* 	Automatyczne rozpoznawanie liczby wykresów do wykreślenia.
+* 	Możliwość edytowania zmian nazwy poszczególnych kanałów
+* 	Możliwość exportu danych do pliku tekstowego
+
 
 
 Harmonogram prac:
