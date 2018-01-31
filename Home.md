@@ -26,5 +26,7 @@ Harmonogram prac:
 * 30.11 Wyświetlanie danych na wykresie w czasie rzeczywistym
 * 14.01 Dopracowanie wizualne
 
+Dodatkowe pliki RTSP_communication służą do wysyłania danych w odpowiednich ramkach. 
+Do funkcji rtspSendData należy podać jako pierwszy argument wskaźnik na funkcję wysyłającą od uartu (przyjmującą dwa argumenty: wskaźnik na buffor oraz jego rozmiar), wskaźnik na tablicę z wartościami int oraz liczbę kanałów.
 
 [Raport](https://drive.google.com/file/d/1P0IfcrVXdkL6hUKkPZUoItC2-HB4Ltej/view?usp=sharing)
