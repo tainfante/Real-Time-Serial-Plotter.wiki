@@ -27,4 +27,4 @@ Harmonogram prac:
 * 14.01 Dopracowanie wizualne
 
 
-[Raport](C:\Users\Agata\Desktop\Agata\Elektronika\Semestr2\Semestr2\Zaawansowane_programowanie_w_języku_java\Sprawozdanie_ZPJJ_Dul_Bochynski.pdf "Sprawozdanie")
+ [Raport]
